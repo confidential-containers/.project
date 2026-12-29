@@ -16,6 +16,9 @@ maturity_log:
   - phase: "sandbox"
     date: "2022-03-08T00:00:00Z"
     issue: "https://github.com/cncf/toc/pull/1084" #
+  - phase: "incubating"
+    date: "2026-07-08T00:00:00Z"
+    issue: "https://github.com/cncf/toc/issues/2236"
 
 repositories:
   - "https://github.com/confidential-containers/guest-components"
